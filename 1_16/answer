@@ -1,0 +1,3 @@
+https://express-app-ali.onrender.com
+
+I deployed the app to Render because it has a free tier and makes it easy to deploy directly from a Docker image. I deployed the image I pushed to my Docker Hub so Render could pull and run the exact same container setup. I had to set the PORT environment variable to 8080 to tell Render to send visitors to port 8080, since my code always listens on 8080 and Render uses port 10000 by default. One downside is that on the free plan, the app goes to sleep when it is inactive, so waking it up can take 50 seconds or more on the next visit.
